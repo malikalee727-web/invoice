@@ -1,0 +1,6 @@
+{
+  "name": "Invoice Generator Pro",
+  "description": "Create, customize, preview, save, and download professional invoices in real time, with multiple elegant templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
